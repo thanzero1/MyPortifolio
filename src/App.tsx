@@ -1,7 +1,7 @@
 import { Typography, Box, Button } from '@mui/material'
 import React, {useState} from 'react'
 import  SendIcon  from '@mui/icons-material/Send'
-import EmailBtn from './components/emailBtn'
+import EmailBtn from './components/EmailBtn'
 import './App.css'
 
 
